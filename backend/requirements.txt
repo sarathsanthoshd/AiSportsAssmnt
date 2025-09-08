@@ -1,0 +1,11 @@
+Flask==2.3.3
+Flask-CORS==4.0.0
+torch==2.2.0
+tokenizers-0.22.0 
+transformers-4.56.1
+mediapipe==0.10.21
+numpy==1.26.4
+av==12.3.0
+scipy==1.13.1
+python-dotenv==1.0.1
+Pillow==10.4.0
